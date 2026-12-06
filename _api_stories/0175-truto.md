@@ -1,7 +1,7 @@
 ---
-title: 'Connect Lucca to ChatGPT: Manage Employee Data & Org Structures via MCP'
-link: https://truto.one/blog/connect-lucca-to-chatgpt-manage-employee-data-and-org-structure/
-published: '2026-06-09'
+title: 'Connect DocuSign to ChatGPT: Manage Envelope Lifecycles via MCP Schemas'
+link: https://truto.one/blog/connect-docusign-to-chatgpt-manage-envelope-lifecycles-via-mcp-schemas/
+published: '2026-08-24'
 provider: truto
 repo: https://github.com/api-evangelist/truto
 domain: truto.one
